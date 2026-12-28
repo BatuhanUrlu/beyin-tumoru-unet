@@ -1,0 +1,2 @@
+En iyi model: epoch 29 (doğrulama Dice 0.751)
+TEST (36 görülmemiş hasta, 486 kesit): Dice 0.751 | IoU 0.651

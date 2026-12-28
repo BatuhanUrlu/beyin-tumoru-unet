@@ -1,0 +1,46 @@
+Cihaz: NVIDIA GeForce RTX 4060 Laptop GPU
+Eğitim: 2179 kesit | Doğrulama: 399 | Test: 486
+Epoch   1/40 |  27.4 sn | eğitim kayıp 1.3390 dice 0.005 | doğrulama kayıp 1.1967 dice 0.000 iou 0.000  ← en iyi, kaydedildi
+Epoch   2/40 |  25.3 sn | eğitim kayıp 1.0869 dice 0.224 | doğrulama kayıp 1.0305 dice 0.253 iou 0.162  ← en iyi, kaydedildi
+Epoch   3/40 |  25.9 sn | eğitim kayıp 0.8971 dice 0.365 | doğrulama kayıp 0.8406 dice 0.375 iou 0.275  ← en iyi, kaydedildi
+Epoch   4/40 |  25.8 sn | eğitim kayıp 0.7385 dice 0.432 | doğrulama kayıp 0.6225 dice 0.513 iou 0.390  ← en iyi, kaydedildi
+Epoch   5/40 |  25.1 sn | eğitim kayıp 0.6408 dice 0.475 | doğrulama kayıp 0.7147 dice 0.397 iou 0.303
+Epoch   6/40 |  25.4 sn | eğitim kayıp 0.5897 dice 0.507 | doğrulama kayıp 0.5256 dice 0.563 iou 0.445  ← en iyi, kaydedildi
+Epoch   7/40 |  25.4 sn | eğitim kayıp 0.5518 dice 0.532 | doğrulama kayıp 0.5409 dice 0.544 iou 0.426
+Epoch   8/40 |  25.4 sn | eğitim kayıp 0.5180 dice 0.561 | doğrulama kayıp 0.4795 dice 0.595 iou 0.475  ← en iyi, kaydedildi
+Epoch   9/40 |  25.4 sn | eğitim kayıp 0.4971 dice 0.579 | doğrulama kayıp 0.4773 dice 0.595 iou 0.477
+Epoch  10/40 |  25.3 sn | eğitim kayıp 0.4784 dice 0.593 | doğrulama kayıp 0.4729 dice 0.602 iou 0.484  ← en iyi, kaydedildi
+Epoch  11/40 |  25.1 sn | eğitim kayıp 0.4582 dice 0.610 | doğrulama kayıp 0.6671 dice 0.405 iou 0.316
+Epoch  12/40 |  25.0 sn | eğitim kayıp 0.4292 dice 0.635 | doğrulama kayıp 0.5082 dice 0.592 iou 0.475
+Epoch  13/40 |  25.1 sn | eğitim kayıp 0.4226 dice 0.639 | doğrulama kayıp 0.4140 dice 0.647 iou 0.543  ← en iyi, kaydedildi
+Epoch  14/40 |  25.0 sn | eğitim kayıp 0.4028 dice 0.656 | doğrulama kayıp 0.4037 dice 0.661 iou 0.547  ← en iyi, kaydedildi
+Epoch  15/40 |  25.1 sn | eğitim kayıp 0.3884 dice 0.668 | doğrulama kayıp 0.3772 dice 0.674 iou 0.578  ← en iyi, kaydedildi
+Epoch  16/40 |  25.4 sn | eğitim kayıp 0.3807 dice 0.674 | doğrulama kayıp 0.3679 dice 0.679 iou 0.582  ← en iyi, kaydedildi
+Epoch  17/40 |  25.5 sn | eğitim kayıp 0.3698 dice 0.683 | doğrulama kayıp 0.3557 dice 0.694 iou 0.588  ← en iyi, kaydedildi
+Epoch  18/40 |  25.5 sn | eğitim kayıp 0.3494 dice 0.701 | doğrulama kayıp 0.3854 dice 0.668 iou 0.570
+Epoch  19/40 |  25.1 sn | eğitim kayıp 0.3433 dice 0.707 | doğrulama kayıp 0.3923 dice 0.662 iou 0.558
+Epoch  20/40 |  25.2 sn | eğitim kayıp 0.3252 dice 0.722 | doğrulama kayıp 0.3408 dice 0.708 iou 0.608  ← en iyi, kaydedildi
+Epoch  21/40 |  25.1 sn | eğitim kayıp 0.3207 dice 0.726 | doğrulama kayıp 0.3732 dice 0.673 iou 0.577
+Epoch  22/40 |  25.4 sn | eğitim kayıp 0.3043 dice 0.739 | doğrulama kayıp 0.3554 dice 0.689 iou 0.592
+Epoch  23/40 |  25.4 sn | eğitim kayıp 0.2966 dice 0.746 | doğrulama kayıp 0.3172 dice 0.727 iou 0.629  ← en iyi, kaydedildi
+Epoch  24/40 |  25.4 sn | eğitim kayıp 0.2901 dice 0.752 | doğrulama kayıp 0.3077 dice 0.734 iou 0.637  ← en iyi, kaydedildi
+Epoch  25/40 |  24.9 sn | eğitim kayıp 0.2863 dice 0.754 | doğrulama kayıp 0.3222 dice 0.722 iou 0.624
+Epoch  26/40 |  25.0 sn | eğitim kayıp 0.2790 dice 0.760 | doğrulama kayıp 0.3115 dice 0.732 iou 0.635
+Epoch  27/40 |  24.8 sn | eğitim kayıp 0.2691 dice 0.769 | doğrulama kayıp 0.3205 dice 0.723 iou 0.628
+Epoch  28/40 |  25.3 sn | eğitim kayıp 0.2663 dice 0.771 | doğrulama kayıp 0.3093 dice 0.730 iou 0.640
+Epoch  29/40 |  25.4 sn | eğitim kayıp 0.2541 dice 0.782 | doğrulama kayıp 0.2880 dice 0.751 iou 0.657  ← en iyi, kaydedildi
+Epoch  30/40 |  25.4 sn | eğitim kayıp 0.2532 dice 0.782 | doğrulama kayıp 0.2932 dice 0.746 iou 0.654
+Epoch  31/40 |  25.2 sn | eğitim kayıp 0.2441 dice 0.790 | doğrulama kayıp 0.2924 dice 0.748 iou 0.654
+Epoch  32/40 |  25.6 sn | eğitim kayıp 0.2424 dice 0.792 | doğrulama kayıp 0.2913 dice 0.748 iou 0.656
+Epoch  33/40 |  25.7 sn | eğitim kayıp 0.2370 dice 0.796 | doğrulama kayıp 0.2995 dice 0.743 iou 0.646
+Epoch  34/40 |  25.5 sn | eğitim kayıp 0.2331 dice 0.800 | doğrulama kayıp 0.2969 dice 0.741 iou 0.652
+Epoch  35/40 |  25.4 sn | eğitim kayıp 0.2312 dice 0.801 | doğrulama kayıp 0.2911 dice 0.747 iou 0.656
+Epoch  36/40 |  25.2 sn | eğitim kayıp 0.2328 dice 0.800 | doğrulama kayıp 0.2892 dice 0.750 iou 0.658
+Epoch  37/40 |  25.1 sn | eğitim kayıp 0.2292 dice 0.803 | doğrulama kayıp 0.2902 dice 0.747 iou 0.657
+Epoch  38/40 |  25.8 sn | eğitim kayıp 0.2268 dice 0.805 | doğrulama kayıp 0.2894 dice 0.748 iou 0.658
+Epoch  39/40 |  25.7 sn | eğitim kayıp 0.2271 dice 0.805 | doğrulama kayıp 0.2871 dice 0.750 iou 0.659
+Epoch  40/40 |  25.8 sn | eğitim kayıp 0.2242 dice 0.808 | doğrulama kayıp 0.2870 dice 0.751 iou 0.660
+
+En iyi model: epoch 29 (doğrulama Dice 0.751)
+TEST (36 görülmemiş hasta, 486 kesit): Dice 0.751 | IoU 0.651
+

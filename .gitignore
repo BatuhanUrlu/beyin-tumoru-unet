@@ -1,0 +1,22 @@
+# veri seti (veri_indir.py ile indirilir)
+veri/
+
+# egitilmis model ve uretilen gorseller
+*.pt
+ciktilar/tahminler/
+ciktilar/video_gorselleri/
+ciktilar/*.png
+*.zip
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editor ve gizli dosyalar
+.idea/
+.vscode/
+.env
+kaggle.json
